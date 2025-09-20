@@ -1,0 +1,12 @@
+extends layout
+
+block content
+  h1= message
+  if error && error.status
+    h2= error.status
+  else
+    h2 500
+  if error && error.stack
+    pre= error.stack
+  else
+    p Something went wrong. Please try again later.
